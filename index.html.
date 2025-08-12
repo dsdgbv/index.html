@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>بورتفوليو — Mohamed Ali</title>
+  <meta name="description" content="بورتفوليو محمد علي — Full Stack Web Developer" />
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --accent:#0066ff;
+      --muted:#6b7280;
+      --dark:#0f1724;
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(180deg,#eef2ff 0%,var(--bg) 100%);
+      color:var(--dark);
+      -webkit-font-smoothing:antialiased;
+      line-height:1.6;
+      direction:rtl;
+    }
+
+    /* container */
+    .wrap{max-width:1100px;margin:0 auto;padding:24px;}
+
+    /* header */
+    header{background:rgba(17,24,39,0.95);color:#fff;position:sticky;top:0;z-index:50;border-radius:6px;padding:12px 18px;margin-bottom:18px;backdrop-filter: blur(6px);}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .logo{font-weight:700;font-size:1.1rem}
+    nav ul{list-style:none;display:flex;gap:10px;padding:0;margin:0}
+    nav a{color:#fff;text-decoration:none;padding:6px 10px;border-radius:6px;font-size:0.95rem}
+    nav a:hover{background:rgba(255,255,255,0.06)}
+    .cta{background:var(--accent);padding:8px 12px;border-radius:6px;color:#fff;text-decoration:none;font-weight:600}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr;align-items:center;gap:16px;background:linear-gradient(90deg,#60a5fa22,#34d39922);padding:28px;border-radius:10px;margin-bottom:20px}
+    .hero h1{margin:0;font-size:1.6rem}
+    .hero p{margin:6px 0;color:var(--muted)}
+    .hero .buttons{display:flex;gap:10px;flex-wrap:wrap}
+
+    /* skills */
+    .skills{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(12,18,35,0.06);margin-bottom:18px;text-align:center}
+    .skill-badges img{margin:6px;vertical-align:middle}
+
+    /* services + about */
+    .two-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:18px}
+    .card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(12,18,35,0.06)}
+    .card h3{margin-top:0;color:var(--dark)}
+
+    /* projects */
+    .projects{margin-bottom:18px}
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+    .project{
+      background:linear-gradient(180deg, rgba(255,255,255,0.9), var(--card));
+      border-radius:10px;overflow:hidden;box-shadow:0 8px 24px rgba(16,24,40,0.06);
+      display:flex;flex-direction:column;align-items:stretch;text-align:center;
+    }
+    .project .thumb{width:100%;height:150px;object-fit:cover;display:block}
+    .project .body{padding:12px}
+    .project h4{margin:8px 0 6px}
+    .project p{color:var(--muted);font-size:0.95rem;margin:0 0 10px}
+    .proj-actions{display:flex;gap:8px;justify-content:center;margin-bottom:8px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-outline{border:1px solid rgba(15,23,36,0.08);color:var(--dark);background:transparent}
+
+    /* contact */
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    a.link{color:var(--accent);text-decoration:none;font-weight:600}
+
+    /* footer */
+    footer{margin-top:24px;padding:18px;text-align:center;color:var(--muted);font-size:0.95rem}
+
+    /* responsive tweaks */
+    @media (min-width:900px){
+      .hero{grid-template-columns:1fr 360px}
+      .hero .panel{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(12,18,35,0.06)}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="nav">
+        <div class="logo">Mohamed Ali</div>
+        <nav>
+          <ul>
+            <li><a href="#about">عنّي</a></li>
+            <li><a href="#services">الخدمات</a></li>
+            <li><a href="#projects">المشاريع</a></li>
+            <li><a href="#contact">تواصل</a></li>
+          </ul>
+        </nav>
+        <a class="cta" href="#projects">شاهد أعمالي</a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>مرحبًا — أنا Mohamed Ali</h1>
+        <p>Full Stack Web Developer — أصمم مواقع احترافية، متاجر إلكترونية، وأنظمة ويب قابلة للتوسيع.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#projects">مشاريع</a>
+          <a class="btn btn-outline" href="#contact">تواصل معي</a>
+        </div>
+      </div>
+      <div class="panel" style="text-align:center">
+        <img src="https://source.unsplash.com/300x300/?developer" alt="avatar" style="width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:10px">
+        <h3 style="margin:6px 0 2px">Mohamed Ali</h3>
+        <p style="margin:0;color:var(--muted)">Full Stack Web Developer — 3 سنوات خبرة</p>
+      </div>
+    </section>
+
+    <!-- skills -->
+    <section id="skills" class="skills card">
+      <h3>المهارات</h3>
+      <div class="skill-badges" style="margin-top:10px">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5" alt="html">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3" alt="css">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="js">
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php" alt="php">
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql" alt="mysql">
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap" alt="bootstrap">
+        <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="react">
+      </div>
+    </section>
+
+    <!-- about + services -->
+    <div class="two-grid">
+      <section id="about" class="card">
+        <h3>من أنا</h3>
+        <p>أنا مطوّر ويب أعمل على بناء تطبيقات ومواقع متجاوبة وسريعة. أجيد PHP, JavaScript, MySQL، وصنع واجهات مستخدم واضحة وسهلة الاستخدام.</p>
+      </section>
+
+      <section id="services" class="card">
+        <h3>الخدمات</h3>
+        <ul style="padding-left:18px;margin:8px 0;color:var(--muted)">
+          <li>تصميم وتطوير مواقع احترافية</li>
+          <li>متاجر إلكترونية ونظم دفع</li>
+          <li>لوحات تحكم وAPIs</li>
+          <li>تحسين الأداء وSEO أساسي</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- projects -->
+    <section id="projects" class="projects">
+      <h2 style="text-align:center;margin-bottom:14px">المشاريع — 8 أعمال مميزة</h2>
+      <div class="projects-grid">
+
+        <!-- 1 -->
+        <article class="project">
+          <img class="thumb" src="https://source.unsplash.com/800x600/?ecommerce,shop" alt="ecommerce">
+          <div class="body">
+            <h4>موقع شبيه أمازون</h4>
+            <p>متجر متكامل مع فلترات، لوحة تحكم، وصفحات منتجات ودفع آمن.</p>
+            <div class="proj-actions">
+              <a class="btn btn-primary" href="#" target="_blank">عرض</a>
+              <a class="btn btn-outline" href="#" target="_blank">كود</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="project">
+          <img class="thumb" src="https://source.unsplash.com/800x600/?restaurant,food" alt="restaurant">
+          <div class="body">
+            <h4>موقع مطعم</h4>
+            <p>قائمة ديناميكية، حجز أونلاين ونظام طلبات.</p>
+            <div class="proj-actions">
+              <a class="btn btn-primary" href="#" target="_blank">عرض</a>
+              <a class="btn btn-outline" href="#" target="_blank">كود</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="project">
+          <img class="thumb" src="https://source.unsplash.com/800x600/?bank,finance" alt="bank">
+          <div class="body">
+            <h4>تطبيق بنكي (محاكاة)</h4>
+            <p>نظام تسجيل دخول، تحويلات وعرض كشف حساب.</p>
+            <div class="proj-actions">
+              <a class="btn btn-primary" href="#" target="_blank">عرض</a>
+              <a class="btn btn-outline" href="#" target="_blank">كود</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="project">
+          <img class="thumb" src="https://source.unsplash.com/800x600/?education,online" alt="education">
+          <div class="body">
+            <h4>منصة تعليمية</h4>
+            <p>دروس فيديو، اختبارات وإدارة مستخدمين متعددة الأدوار.</p>
+            <div class="proj-actions">
+              <a class="btn btn-primary" href="#" target="_blank">عرض</a>
+              <a class="btn btn-outline" href="#" target="_blank">كود</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="project">
+          <img class="thumb" src="https://source.unsplash.com/800x600/?travel,booking" alt="travel">
+          <div class="body">
+            <h4>موقع سفر وحجوزات</h4>
+            <p>بحث الرحلات، حجوزات فنادق وعروض.</p>
+            <div class="proj-actions">
+              <a class="btn btn-primary" href="#" target="_blank">عرض</a>
+              <a class="btn btn-outline" href="#" target="_blank">كود</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="project">
+          <img class="thumb" src="https://source.unsplash.com/800x600/?fitness,gym" alt="fitness">
+          <div class="body">
+            <h4>تطبيق لياقة</h4>
+            <p>جداول تدريب، متابعة تقدم ونصائح تغذية.</p>
+            <div class="proj-actions">
+              <a class="btn btn-primary" href="#" target="_blank">عرض</a>
+              <a class="btn btn-outline" href="#" target="_blank">كود</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="project">
+          <img class="thumb" src="https://source.unsplash.com/800x600/?news,media" alt="news">
+          <div class="body">
+            <h4>موقع أخبار</h4>
+            <p>واجهة عرض أخبار، تصنيفات وبحث متقدم.</p>
+            <div class="proj-actions">
+              <a class="btn btn-primary" href="#" target="_blank">عرض</a>
+              <a class="btn btn-outline" href="#" target="_blank">كود</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="project">
+          <img class="thumb" src="https://source.unsplash.com/800x600/?portfolio,design" alt="portfolio">
+          <div class="body">
+            <h4>بورتفوليو شخصي</h4>
+            <p>عرض أعمال، سيرة ذاتية قابلة للطباعة وروابط تواصل.</p>
+            <div class="proj-actions">
+              <a class="btn btn-primary" href="#" target="_blank">عرض</a>
+              <a class="btn btn-outline" href="#" target="_blank">كود</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="card">
+      <h3>تواصل معي</h3>
+      <div class="contact-list">
+        <div>📧 البريد: <a class="link" href="mailto:ddkcmrl@gmail.com">ddkcmrl@gmail.com</a></div>
+        <div>🐙 جيت هاب: <a class="link" href="https://github.com/Fdscvd" target="_blank">Fdscvd</a></div>
+        <div>📱 رقم: 01090466376</div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Mohamed Ali — All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    // لو احتجت تغير روابط المشاريع أو الصور من الموبايل بعد الرفع
+    // تقدر تعدل عناصر .project .btn و href بتاعهم من صفحة الريبو مباشرة
+    console.log("Portfolio ready");
+  </script>
+</body>
+</html>
